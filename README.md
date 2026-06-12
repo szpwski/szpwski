@@ -14,7 +14,7 @@ Senior Data Scientist with a Mathematics background. I focus on bridging the gap
 
 - 🏢 Working at **Kinesso Poland** as **Senior Data Scientist**
 - 🔬 Currently researching: **Tidal volume estimation for digital health systems using wearable sensors**
-- 💬 Ask me about: **Anything in the realm of Data Science, AI, or operationalizing research—I'm always open to discussing new ideas!**
+- 💬 Ask me about: **Anything in the realm of Data Science, AI, or operationalizing research — I'm always open to discussing new ideas!**
 - 📍 Based in Gdańsk, Poland
 
 ## 🏗️ What I Build
