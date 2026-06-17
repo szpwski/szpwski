@@ -1,14 +1,4 @@
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/Hi.gif" width="30px" height="30px">
-
-# Hey, I'm Szymon
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=24&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Senior+Data+Scientist)](https://git.io/typing-svg)
-
-</div>
-
-## 🧠 About Me
+## Hey, I'm Szymon 👋
 
 Senior Data Scientist with a Mathematics background. I focus on bridging the gap between research and operational engineering, turning complex mathematical concepts into robust, production-ready architecture. 
 
