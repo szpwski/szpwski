@@ -2,7 +2,7 @@
 
 Senior Data Scientist with a Mathematics background. I focus on bridging the gap between research and operational engineering, turning complex mathematical concepts into robust, production-ready architecture. 
 
-- 🏢 Working at **Kinesso Poland** as **Senior Data Scientist**
+- 🏢 Working at **Honeywell Technologies** as **Advanced Data Scientist**
 - 🔬 Currently researching: **Tidal volume estimation for digital health systems using wearable sensors**
 - 💬 Ask me about: **Anything in the realm of Data Science, AI, or operationalizing research — I'm always open to discussing new ideas!**
 - 📍 Based in Gdańsk, Poland
